@@ -1,0 +1,61 @@
+{
+  "name": "Kairo",
+  "short_name": "Kairo",
+  "description": "Sistema personal mobile-first para hábitos, sueño, horario, gimnasio, nutrición, moda y finanzas.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "categories": ["lifestyle", "health", "fitness", "productivity", "finance"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/kairo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Hoy",
+      "short_name": "Hoy",
+      "url": "/?tab=hoy"
+    },
+    {
+      "name": "Gym",
+      "short_name": "Gym",
+      "url": "/?tab=gym"
+    },
+    {
+      "name": "Macros",
+      "short_name": "Macros",
+      "url": "/?tab=macros"
+    },
+    {
+      "name": "Hub",
+      "short_name": "Hub",
+      "url": "/?tab=hub"
+    }
+  ]
+}

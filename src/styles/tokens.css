@@ -1,0 +1,61 @@
+:root {
+  /* Palette — Obsidian minimalista de alto contraste */
+  --bg-root: #050506;
+  --bg-canvas: #09090b;
+  --bg-card: #111114;
+  --bg-card-hover: #16161a;
+  --bg-elevated: #18181d;
+  --bg-nav: rgba(12, 12, 15, 0.86);
+  --bg-header: rgba(9, 9, 11, 0.82);
+  --bg-sheet: #121216;
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-highlight: rgba(255, 255, 255, 0.22);
+
+  /* Typography */
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #71717a;
+  --text-inverse: #09090b;
+
+  /* Semantic accents — quirúrgicos y legibles sobre negro */
+  --accent-primary: #e2f163;
+  --accent-primary-soft: rgba(226, 241, 99, 0.14);
+  --accent-sleep: #a78bfa;
+  --accent-sleep-soft: rgba(167, 139, 250, 0.14);
+  --accent-water: #38bdf8;
+  --accent-water-soft: rgba(56, 189, 248, 0.14);
+  --accent-carb: #e2f163;
+  --accent-fat: #fb923c;
+  --accent-fat-soft: rgba(251, 146, 60, 0.14);
+  --accent-warning: #fbbf24;
+  --accent-warning-soft: rgba(251, 191, 36, 0.13);
+  --accent-income: #4ade80;
+  --accent-income-soft: rgba(74, 222, 128, 0.13);
+  --accent-expense: #f87171;
+  --accent-expense-soft: rgba(248, 113, 113, 0.13);
+  --accent-food: #34d399;
+  --accent-food-soft: rgba(52, 211, 153, 0.13);
+
+  /* Spacing & Layout */
+  --app-max-width: 430px;
+  --header-height: 64px;
+  --nav-height: 66px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* Radii */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
